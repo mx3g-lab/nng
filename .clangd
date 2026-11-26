@@ -1,0 +1,10 @@
+# clangd 配置
+#
+# nng 是纯 C11 + CMake 工程；build/ 下由
+#   cmake -S . -B build -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+# 生成 compile_commands.json。做交叉编译时把这里改成对应的 build 目录。
+CompileFlags:
+  CompilationDatabase: build
+
+Diagnostics:
+  UnusedIncludes: None
